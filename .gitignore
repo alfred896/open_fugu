@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtualenv
+.venv/
+venv/
+
+# Segreti e env locali
+.env
+.env.*
+!.env.example
+env.md
+
+# Artefatti generati (label + checkpoint)
+cache/
+
+# Modelli HuggingFace (cache locale)
+.huggingface/
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Jupyter
+.ipynb_checkpoints/
+ Agent.md
+ env.md
